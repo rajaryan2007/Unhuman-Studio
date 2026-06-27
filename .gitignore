@@ -1,0 +1,35 @@
+# Build and output directories
+bin/
+bin-int/
+build/
+.vs/
+.idea/
+.vscode/
+
+# Build artifacts
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# CMake caches
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+Makefile
+
+# Dependencies / Third-party binaries (that are auto-fetched)
+UHS/vendor/Qt6/
+UHS/vendor/Vulkan-Headers/
+.aqt_venv/
+
+# Scratch and temporary files
+scratch/
+__pycache__/
+*.pyc
+
+# Local config
+*.user
+*.suo
