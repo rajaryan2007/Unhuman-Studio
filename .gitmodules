@@ -1,0 +1,21 @@
+[submodule "UHS/vendor/GLFW"]
+	path = UHS/vendor/GLFW
+	url = https://github.com/glfw/glfw.git
+[submodule "UHS/vendor/glm"]
+	path = UHS/vendor/glm
+	url = https://github.com/g-truc/glm.git
+[submodule "UHS/vendor/imgui"]
+	path = UHS/vendor/imgui
+	url = https://github.com/ocornut/imgui.git
+[submodule "UHS/vendor/imGuizmo"]
+	path = UHS/vendor/imGuizmo
+	url = https://github.com/CedricGuillemet/ImGuizmo.git
+[submodule "UHS/vendor/spdlog"]
+	path = UHS/vendor/spdlog
+	url = https://github.com/gabime/spdlog.git
+[submodule "UHS/vendor/volk"]
+	path = UHS/vendor/volk
+	url = https://github.com/zeux/volk.git
+[submodule "UHS/vendor/VulkanMemoryAllocator"]
+	path = UHS/vendor/VulkanMemoryAllocator
+	url = https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator.git
